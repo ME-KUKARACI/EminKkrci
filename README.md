@@ -21,4 +21,4 @@ Tasarım, canlı sitenin html.to.design eklentisiyle Figma'ya aktarılmasıyla o
 
 | Figma tasarımı | Web sayfası |
 |---|---|
-| ![Figma tasarımı](görsel1.png) | ![Web sayfası](görsel2.png) |
+| ![Figma tasarımı](görsel2.png) | ![Web sayfası](görsel1.png) |
